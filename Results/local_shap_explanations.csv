@@ -1,0 +1,11 @@
+event_id,prediction,feature,feature_value,shap_value
+replay-0001,BruteForce,Fwd Packet Length Mean,7.0,0.11009527458056917
+replay-0001,BruteForce,Total Length of Fwd Packets,14.0,0.09988206403562638
+replay-0001,BruteForce,Fwd Packet Length Max,14.0,0.0931152986885145
+replay-0001,BruteForce,Fwd Packet Length Std,9.899494937,0.06966951989762064
+replay-0001,BruteForce,SYN Flag Count,1.0,0.05198366681460542
+replay-0004,PortScan,Fwd Packet Length Mean,0.0,0.10770848813614241
+replay-0004,PortScan,Total Length of Fwd Packets,0.0,0.09966439763863999
+replay-0004,PortScan,Fwd Packet Length Max,0.0,0.09843592877048238
+replay-0004,PortScan,ACK Flag Count,0.0,0.04721659944864595
+replay-0004,PortScan,Total Backward Packets,1.0,0.04136360141650909

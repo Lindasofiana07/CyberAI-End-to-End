@@ -1,0 +1,6 @@
+Metric,Unit,BruteForce,PortScan,Mean
+MTTD,seconds,2.253,1.874,2.064
+MTTR,seconds,62.183,62.181,62.182
+Human_Review_Time,seconds,64.068,87.485,75.777
+Inference_and_Policy,milliseconds,280.780,120.324,200.552
+SHAP_Explanation,milliseconds,47.894,16.126,32.010

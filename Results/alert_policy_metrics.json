@@ -1,0 +1,26 @@
+{
+  "threshold": 0.6,
+  "target_validation_fpr": 0.01,
+  "validation": {
+    "tn": 64238,
+    "fp": 0,
+    "fn": 7,
+    "tp": 1622,
+    "fpr": 0.0,
+    "precision_attack": 1.0,
+    "recall_attack": 0.9957028852056476,
+    "f1_attack": 0.9978468163641956
+  },
+  "test": {
+    "tn": 64237,
+    "fp": 1,
+    "fn": 15,
+    "tp": 1614,
+    "fpr": 1.5567109810392603e-05,
+    "precision_attack": 0.9993808049535604,
+    "recall_attack": 0.990791896869245,
+    "f1_attack": 0.9950678175092479
+  },
+  "test_roc_auc_attack": 0.9999061290855327,
+  "test_average_precision_attack": 0.9989548510344634
+}

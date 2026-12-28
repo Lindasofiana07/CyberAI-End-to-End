@@ -1,0 +1,11 @@
+{
+    "whitelist": [
+        "127.0.0.0/8",
+        "::1/128"
+    ],
+    "approval_required_severities": [
+        "high",
+        "critical"
+    ],
+    "response_mode": "dry_run"
+}

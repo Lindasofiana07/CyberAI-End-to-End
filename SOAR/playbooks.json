@@ -1,0 +1,29 @@
+{
+  "name": "Cyber AI SOAR",
+  "version": "1.0",
+  "mode": "dry_run",
+  "playbooks": {
+    "BruteForce": {
+      "severity": "high",
+      "actions": [
+        "SIMULATE_IP_BLOCK",
+        "ESCALATE_TO_ANALYST",
+        "CREATE_INCIDENT"
+      ]
+    },
+    "PortScan": {
+      "severity": "medium",
+      "actions": [
+        "SIMULATE_RATE_LIMIT",
+        "FLAG_SUSPICIOUS_ACTIVITY",
+        "CREATE_INCIDENT"
+      ]
+    },
+    "Benign": {
+      "severity": "informational",
+      "actions": [
+        "MONITOR_ONLY"
+      ]
+    }
+  }
+}

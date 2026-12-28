@@ -1,0 +1,10 @@
+{
+    "deployment": "single-node",
+    "wazuh_version": "5.0.0",
+    "upstream_repository": "https://github.com/wazuh/wazuh-docker",
+    "git_commit": "c52c319e18519f680576519608d8de30558aaf7b",
+    "indexer_heap_size": "1g",
+    "integration": "cyber-ai",
+    "response_mode": "dry_run",
+    "environment": "isolated laboratory"
+}

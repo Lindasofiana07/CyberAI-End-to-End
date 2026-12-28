@@ -247,7 +247,7 @@ Jaga model yang dimuat dengan joblib, CA/private key, password, token enrollment
 ## Artefak pengumpulan
 
 - Paper IEEE PDF: tambahkan file PDF final ke repository bila diizinkan.
-- Repository GitHub/GitLab: **[ISI URL REPOSITORY SETELAH UPLOAD]**.
+- Repository GitHub/GitLab: (https://github.com/Lindasofiana07/CyberAI-End-to-End.git)
 - Video demonstrasi (unlisted, 7–10 menit): **[ISI URL VIDEO SETELAH UPLOAD]**.
 
 ## Referensi utama
